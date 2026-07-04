@@ -2,11 +2,11 @@
 
 > Draw in the air using just your hand gestures, powered by real-time computer vision.
 
-**Created by Bharath**
+**Created by Srijith**
 
 ## 🌐 Live Demo
 
-👉 **[Try Air Draw Now!](https://akshat17tiwari.github.io/AirDraw/)**
+👉 **[Try Air Draw Now!]()**
 
 ---
 
@@ -64,4 +64,4 @@ gesture draw/
 
 ---
 
-Made with 🤟 by **Bharath**
+Made with 🤟 by **Srijith**
